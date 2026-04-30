@@ -1382,6 +1382,7 @@ ANALYZER_OBJS = \
 OBJS = \
 	$(GIMPLE_MATCH_PD_SEQ_O) \
 	gimple-match-exports.o \
+	match-pd-stubs.o \
 	$(GENERIC_MATCH_PD_SEQ_O) \
 	insn-attrtab.o \
 	insn-automata.o \
